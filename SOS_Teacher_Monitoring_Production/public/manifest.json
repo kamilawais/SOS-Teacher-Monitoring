@@ -1,0 +1,11 @@
+{
+  "name": "SOS Teacher Monitoring - Sialkot",
+  "short_name": "SOS Monitor",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0b4f87",
+  "description": "Teacher attendance and daily teaching reports.",
+  "icons": [{"src":"/icons/sos-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
