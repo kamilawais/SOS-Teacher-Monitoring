@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="SOS Village Sialkot">
+  <rect width="128" height="128" rx="28" fill="#0b4f87"/>
+  <g fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800">
+    <text x="64" y="49" font-size="39" letter-spacing="-1.8">SOS</text>
+    <text x="64" y="75" font-size="19" letter-spacing="0.2">VILLAGE</text>
+    <text x="64" y="96" font-size="13" letter-spacing="1.1">SIALKOT</text>
+  </g>
+</svg>
